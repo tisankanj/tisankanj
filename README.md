@@ -38,7 +38,7 @@ Most of what I know came from the unglamorous half of that: idempotent payment w
 | Organization | What it is | |
 | --- | --- | --- |
 | [**Yarl Ventures (PVT) Ltd**](https://github.com/Yarl-Ventures-PVT-Ltd) | The company. Technology partner for SMEs and growth-stage businesses | [yarlventures.com](https://yarlventures.com) |
-| **Tisankan.dev** | Open-source packages and developer tooling | [tisankan.dev](https://tisankan.dev) |
+| [**Tisankan.dev**](https://github.com/tisankandev) | Open-source packages and developer tooling | [tisankan.dev](https://tisankan.dev) |
 | [**EDUS Tutor**](https://github.com/edustutor) | Education platform. Classes, attendance, exams, fee collection | [edustutor.com](https://edustutor.com) |
 | [**MediMan**](https://github.com/mediman-ife) | Telehealth. Consultations, video and audio calls, e-prescriptions | [mediman.life](https://mediman.life) |
 | [**Starly.me**](https://github.com/Starly-me) | Product work in progress | |
@@ -79,7 +79,6 @@ Contributions are welcome. The good first issues are a quick way in.
 | [**openrouter-ai-sdks**](https://www.npmjs.com/package/openrouter-ai-sdks) | OpenRouter AI SDK for Node.js | [![npm](https://img.shields.io/npm/v/openrouter-ai-sdks?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/openrouter-ai-sdks) |
 | [**s3-file-uploader**](https://www.npmjs.com/package/s3-file-uploader) | Small wrapper for uploading files to Amazon S3 | [![npm](https://img.shields.io/npm/v/s3-file-uploader?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/s3-file-uploader) |
 | [**social-share-links-generator**](https://www.npmjs.com/package/social-share-links-generator) | Share link generation for the major social platforms | [![npm](https://img.shields.io/npm/v/social-share-links-generator?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/social-share-links-generator) |
-| [**capdrift**](https://pub.dev/packages/capdrift) | Shows what a Dart package can do, what changed between versions, and whether that change violates your policy. Capability fingerprints, execution surfaces, behavioural diffing. Never executes the code it reads | [![pub](https://img.shields.io/pub/v/capdrift?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/capdrift) |
 | [**deo_emerges**](https://pub.dev/packages/deo_emerges) | Flutter networking on Dio. Request deduplication, typed responses, uploads and downloads with progress. Two dependencies, all six platforms, WebAssembly ready, 160/160 on pub.dev | [![pub](https://img.shields.io/pub/v/deo_emerges?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/deo_emerges) |
 | [**file_compression_plus**](https://pub.dev/packages/file_compression_plus) | Flutter. Image and PDF compression with quality and dimension control | [![pub](https://img.shields.io/pub/v/file_compression_plus?style=flat-square&color=0175C2&logo=dart&logoColor=white)](https://pub.dev/packages/file_compression_plus) |
 
@@ -159,7 +158,6 @@ Most of my work lives inside the organizations above rather than on this profile
 
 [LinkedIn](https://www.linkedin.com/in/tisankan) ·
 [GitHub @tisankanj](https://github.com/tisankanj) ·
-[GitHub @Tisankan-dev](https://github.com/Tisankan-dev) ·
 [npm](https://www.npmjs.com/~tisankan) ·
 [DEV](https://dev.to/tisankan) ·
 [Stack Overflow](https://stackoverflow.com/users/22553826/tisankan) ·
