@@ -57,8 +57,21 @@ Most of what I know came from the unglamorous half of that: idempotent payment w
 
 I publish tooling I actually use. Everything MIT, documented and maintained.
 
+**New: [slop-check](https://github.com/tisankanj/slop-check)** catches the leftovers of unreviewed AI code in your diff before your reviewer does: swallowed errors, `// ... existing code ...` pasted from a chat, comments that narrate the edit, `as any` and debug logs. It reads only the lines your branch added and gives the change one slop score from 0 to 100. A zero-dependency CLI and a GitHub Action, with every rule calibrated on express, requests, cobra and ky so it stays quiet on code written by people.
+
+```bash
+npx @tisankan/slop-check
+```
+
+[![GitHub stars](https://img.shields.io/github/stars/tisankanj/slop-check?style=flat-square&logo=github&label=stars)](https://github.com/tisankanj/slop-check)
+[![npm](https://img.shields.io/npm/v/@tisankan/slop-check?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/@tisankan/slop-check)
+[![Good first issues](https://img.shields.io/github/issues/tisankanj/slop-check/good%20first%20issue?style=flat-square&label=good%20first%20issues&color=7057ff)](https://github.com/tisankanj/slop-check/labels/good%20first%20issue)
+
+Contributions are welcome. The good first issues are a quick way in.
+
 | Package | What it does | Version |
 | --- | --- | --- |
+| [**slop-check**](https://github.com/tisankanj/slop-check) | Catches AI slop in the lines your branch added and scores the change from 0 to 100. CLI and GitHub Action, zero dependencies | [![npm](https://img.shields.io/npm/v/@tisankan/slop-check?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/@tisankan/slop-check) |
 | [**vetdeps**](https://www.npmjs.com/package/vetdeps) | Tells you whether an npm package you are about to install is the one you think it is. Catches typosquats, AI-hallucinated names and known malware. Zero dependencies, zero telemetry | [![npm](https://img.shields.io/npm/v/vetdeps?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/vetdeps) |
 | [**depshield**](https://www.npmjs.com/package/depshield) | Dependency analyzer. Finds unused packages and cuts bundle size with AST-based detection | [![npm](https://img.shields.io/npm/v/depshield?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/depshield) |
 | [**async-queue-manager-tsk**](https://www.npmjs.com/package/async-queue-manager-tsk) | Async task queues with DAG dependencies and adaptive concurrency | [![npm](https://img.shields.io/npm/v/async-queue-manager-tsk?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/async-queue-manager-tsk) |
