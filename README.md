@@ -15,6 +15,8 @@ React and Flutter on the front, AWS underneath.
 [![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~tisankan)
 [![dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/tisankan)
 [![Email](https://img.shields.io/badge/hello@tisankan.dev-EA4335?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:hello@tisankan.dev)
+[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/tisankanj)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/tisankanj)
 
 ![Profile views](https://komarev.com/ghpvc/?username=tisankanj&label=Profile%20views&color=0e75b6&style=flat-square)
 [![Followers](https://img.shields.io/github/followers/tisankanj?style=flat-square&logo=github&label=Followers&color=1F6FEB)](https://github.com/tisankanj)
@@ -68,6 +70,10 @@ npx @tisankan/slop-check
 [![Good first issues](https://img.shields.io/github/issues/tisankanj/slop-check/good%20first%20issue?style=flat-square&label=good%20first%20issues&color=7057ff)](https://github.com/tisankanj/slop-check/labels/good%20first%20issue)
 
 Contributions are welcome. The good first issues are a quick way in.
+
+If my tools save you time, you can support the work on
+[GitHub Sponsors](https://github.com/sponsors/tisankanj) or
+[Buy Me a Coffee](https://buymeacoffee.com/tisankanj).
 
 | Package | What it does | Version |
 | --- | --- | --- |
